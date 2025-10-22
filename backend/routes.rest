@@ -1,0 +1,27 @@
+###-home route
+GET http://localhost:5000/
+###-register controller
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "name":"Tejashvi",
+    "email":"Tejashvi123@mail.com",
+    "password":"tejas@123",
+    "phone":"8527001080",
+    "address":"123 Main St",
+    "answer":"blue"
+}
+###-login controller
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email":"Tejashvi123@mail.com",
+    "password":"tejas@123"
+}
+
+# {
+#     "email":"ajay@mail.com",
+#     "password":"ajay@123"
+# }
